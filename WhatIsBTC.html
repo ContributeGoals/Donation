@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>What Is Bitcoin and How to Donate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Hint to user agents for dark UI defaults; no CSS used -->
+  <meta name="color-scheme" content="dark">
+</head>
+<body bgcolor="#0b0f14" text="#e5e7eb" link="#9ca3af" vlink="#9ca3af" alink="#ffffff">
+  <header>
+    <h1>What Is Bitcoin and How to Donate</h1>
+    <p>
+      Bitcoin is internet-native cash. You can send it directly from one person to another—no bank account or middleman required.
+      Think of it like email for money: you type in a destination address, choose an amount, and send.
+    </p>
+    <p>
+      Important: The value of bitcoin is dynamic. Its price compared to dollars (or your local currency) changes over time, sometimes quickly.
+    </p>
+    <hr>
+  </header>
+
+  <section>
+    <h2>At a glance: donating with Bitcoin</h2>
+    <ol>
+      <li>Get a Bitcoin wallet (an app that lets you hold and send bitcoin). If you’re new, a simple desktop wallet like Electrum is a good place to start.</li>
+      <li>Ask the recipient for their Bitcoin address (or find it on their donation page). It may be shown as text and as a QR code.</li>
+      <li>Open your wallet, go to “Send,” paste or scan the address, and choose the amount you want to donate.</li>
+      <li>Accept the default network fee your wallet suggests (this fee goes to the network to process your transaction).</li>
+      <li>Send. The transaction will appear as “pending” until it has confirmations on the network.</li>
+    </ol>
+    <p>
+      That’s the whole flow. The rest of this page simply explains those steps in plain language so you can donate confidently.
+    </p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Wallets in plain language</h2>
+    <p>
+      A wallet is just software that manages your keys. An easy analogy is a locked mailbox:
+    </p>
+    <ul>
+      <li>The mailbox location is like a <strong>Bitcoin address</strong> — people can put money in (send to you) but can’t take it out.</li>
+      <li>The key in your pocket is like your <strong>private key</strong> — it lets you spend. Anyone with this key can move the money.</li>
+      <li>A wallet keeps your key safe and helps you send to other addresses.</li>
+    </ul>
+    <p>
+      Most modern wallets generate a <strong>seed phrase</strong> — 12 or 24 words — that can recreate your wallet. This is your master backup.
+    </p>
+
+    <h3>Which wallet should a beginner use?</h3>
+    <p>
+      For a straightforward, donation-only use case, many beginners find <strong>Electrum</strong> (desktop) easy to understand. It shows a clear “Send” tab, lets you paste addresses, and suggests a reasonable fee. You can use it just to send a donation.
+    </p>
+
+    <h3>Quick setup checklist (Electrum or similar)</h3>
+    <ol>
+      <li>Install the wallet on a device you control.</li>
+      <li>Create a new standard wallet. When shown the <strong>seed phrase</strong> (12 or 24 words), write it down on paper and store it safely offline.</li>
+      <li>Set a wallet password/PIN to protect local access to the app.</li>
+      <li>Open the <strong>Send</strong> tab. You’re ready to donate.</li>
+    </ol>
+    <p>
+      Important: Never share your seed phrase or private key with anyone. The seed phrase is the only way to recover your wallet if you lose access to your device.
+    </p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Bitcoin addresses: what you’ll see</h2>
+    <p>
+      Donation addresses are strings of letters and numbers. Common formats include:
+    </p>
+    <ul>
+      <li><strong>Bech32 (SegWit):</strong> starts with <code>bc1...</code> — preferred for lower fees in many wallets.<br>
+          Example (not valid): <code>bc1qexampleaddress00000000000000000000000000000</code></li>
+      <li><strong>P2SH:</strong> starts with <code>3</code>.<br>
+          Example (not valid): <code>3ExampleAddressDoNotUse1234567890ABC</code></li>
+      <li><strong>Legacy:</strong> starts with <code>1</code>.<br>
+          Example (not valid): <code>1ExampleAddressDoNotUse1234567890ABC</code></li>
+    </ul>
+    <p>
+      Many donation pages also show a QR code. Scanning the QR in your wallet app avoids typos. If you copy-paste the address, compare the first few and last few characters to ensure they match exactly.
+    </p>
+
+    <h3>bitcoin: URI (optional)</h3>
+    <p>
+      Sometimes a donation link uses a <strong>bitcoin URI</strong>, which can include the address and an amount. Your wallet can often open these directly.
+    </p>
+    <p>
+      Example (not valid):<br>
+      <code>bitcoin:bc1qexampleaddress00000000000000000000000000000?amount=0.001</code>
+    </p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>How to send a donation (generic steps)</h2>
+    <ol>
+      <li><strong>Get the address:</strong> Copy it from the donation page or scan the QR code with your wallet.</li>
+      <li><strong>Open your wallet’s Send screen:</strong> Paste the address into the “To” or “Recipient” field.</li>
+      <li><strong>Enter the amount:</strong> Choose how much to send. Remember that bitcoin’s value in dollars is dynamic.</li>
+      <li><strong>Fee:</strong> Keep the default fee your wallet suggests unless you know what you’re doing. Higher fees tend to confirm faster; lower fees may take longer.</li>
+      <li><strong>Double-check:</strong> Verify the address (start and end match), the amount, and the fee.</li>
+      <li><strong>Send:</strong> Confirm/send the transaction. Your wallet will show it as pending until the network confirms it.</li>
+      <li><strong>Optional test:</strong> For larger donations, send a small test amount first. Once that confirms, send the remainder.</li>
+    </ol>
+
+    <h3>Sending with Electrum (example flow)</h3>
+    <ol>
+      <li>Open Electrum and select the <strong>Send</strong> tab.</li>
+      <li>Paste the donation address into the <strong>Pay to</strong> field.</li>
+      <li>Enter the amount you wish to donate.</li>
+      <li>Leave the default fee setting. If there’s a “Preview” button, you can use it to review details.</li>
+      <li>Click <strong>Send</strong> and enter your wallet password if prompted.</li>
+      <li>Electrum will show the transaction as unconfirmed, then confirmed once included in a block.</li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Fees and confirmations</h2>
+    <ul>
+      <li><strong>Fee:</strong> A small amount paid to include your transaction in the next blocks. Wallets usually estimate this for you.</li>
+      <li><strong>Timing:</strong> New blocks are added roughly every 10 minutes on average. Your donation may confirm in the next block or a few blocks later, depending on the fee and network activity.</li>
+      <li><strong>Confirmations:</strong> Many recipients consider a donation “final” after 1–3 confirmations. Your wallet will show the confirmation count.</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Safety essentials</h2>
+    <ul>
+      <li><strong>Irreversible:</strong> Bitcoin transactions can’t be undone. Double-check the address and amount before sending.</li>
+      <li><strong>Seed phrase backup:</strong> When you set up your wallet, write down the 12 or 24-word seed phrase and store it in a safe place offline. Never share it.</li>
+      <li><strong>Watch for lookalikes:</strong> Don’t rely on memory. Compare the first few and last few characters of the address carefully.</li>
+      <li><strong>Right network:</strong> If your app mentions networks, select Bitcoin (BTC). Don’t use lookalike networks or tickers.</li>
+      <li><strong>Test for large amounts:</strong> Send a small test first if you’re nervous or donating a larger amount.</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Examples (for illustration only — do not send)</h2>
+    <p>
+      Address only:<br>
+      <code>bc1qexampleaddress00000000000000000000000000000</code>
+    </p>
+    <p>
+      Address with amount via bitcoin URI:<br>
+      <code>bitcoin:bc1qexampleaddress00000000000000000000000000000?amount=0.0005</code>
+    </p>
+    <p>
+      Legacy-style address (not valid):<br>
+      <code>1ExampleAddressDoNotUse1234567890ABC</code>
+    </p>
+    <p>
+      P2SH-style address (not valid):<br>
+      <code>3ExampleAddressDoNotUse1234567890ABC</code>
+    </p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>FAQ</h2>
+    <p><strong>How long will my donation take?</strong><br>
+      Often 10–30 minutes, but it depends on the fee and network activity. Your wallet will show confirmations as they arrive.
+    </p>
+    <p><strong>What if I paste the wrong address?</strong><br>
+      If the address is valid but not the recipient’s, funds will go to that address and cannot be reversed. Always verify before sending.
+    </p>
+    <p><strong>Do I need to include a message?</strong><br>
+      Usually no. Most donations are just an amount sent to an address. If a message is required, the donation page will say so.
+    </p>
+    <p><strong>Why is there a fee?</strong><br>
+      The fee helps the network process your transaction. Wallets estimate it automatically; you can usually leave the default.
+    </p>
+    <p><strong>Can I get a refund?</strong><br>
+      Bitcoin doesn’t have built-in refunds. If a refund is offered, the recipient must send a new transaction back to you.
+    </p>
+    <p><strong>BTC vs other tickers or networks?</strong><br>
+      Ensure you are using Bitcoin (BTC). Don’t send to similar-sounding currencies or other networks.
+    </p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>Glossary</h2>
+    <p><strong>Address:</strong> Where you send bitcoin. Comparable to an email address, but for money.</p>
+    <p><strong>Wallet:</strong> Software that holds your keys and lets you send or receive bitcoin.</p>
+    <p><strong>Seed phrase:</strong> 12 or 24 words that can recreate your wallet. Keep it private and backed up offline.</p>
+    <p><strong>Fee:</strong> A small amount paid to the network to process your transaction.</p>
+    <p><strong>Confirmation:</strong> Your transaction being included in a block and then buried by more blocks over time.</p>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p>
+      Notes: This page focuses on practical, donation-oriented guidance. Bitcoin’s value is dynamic and can change at any time.
+      Transactions are final once confirmed. This is general information — consider local rules and taxes where you live.
+    </p>
+  </footer>
+</body>
+</html>
